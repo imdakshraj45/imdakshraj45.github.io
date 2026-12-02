@@ -1,0 +1,15 @@
+{
+  "name": "Daksh Raj Singh Solanki · Software Engineer",
+  "short_name": "Daksh",
+  "description": "Portfolio of Daksh Raj Singh Solanki, Software Engineer building secure, scalable backends with C#, ASP.NET Core and Azure.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "minimal-ui",
+  "background_color": "#050b14",
+  "theme_color": "#050b14",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
